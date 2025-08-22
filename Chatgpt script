@@ -1,0 +1,4 @@
+cd ~
+mkdir -p og-0g-node
+cd og-0g-node
+git init
